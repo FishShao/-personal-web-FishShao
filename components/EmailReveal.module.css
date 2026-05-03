@@ -1,0 +1,39 @@
+.section {
+  padding: 0 24px 80px;
+  text-align: left;
+}
+
+.label {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  text-transform: uppercase;
+  font-size: 13px;
+  letter-spacing: 0.16em;
+  margin-bottom: 6px;
+}
+
+.emailWrap {
+  padding-left: 96px;
+}
+
+.email {
+  display: inline-block;
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-weight: 700;
+  font-size: clamp(16px, 1.6vw, 22px);
+  line-height: 1.3;
+  letter-spacing: -0.005em;
+  text-transform: lowercase;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1.5px;
+}
+
+.email:hover {
+  text-decoration-thickness: 2.5px;
+}
+
+@media (max-width: 600px) {
+  .emailWrap {
+    padding-left: 48px;
+  }
+}

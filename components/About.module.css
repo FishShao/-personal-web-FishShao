@@ -1,0 +1,84 @@
+.section {
+  background: var(--bg-dark);
+  color: var(--fg-dark);
+  padding: 60px 24px 100px;
+  position: relative;
+  border-top: 1px solid var(--rule-dark);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.topLabel {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  margin-bottom: 60px;
+}
+
+.center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+  max-width: 640px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.photo {
+  position: relative;
+  width: clamp(180px, 22vw, 260px);
+  aspect-ratio: 1 / 1;
+  background: #2a2a2a;
+  filter: grayscale(1);
+  overflow: hidden;
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.placeholder {
+  width: 100%;
+  height: 100%;
+  background:
+    repeating-linear-gradient(
+      45deg,
+      #1f1f1f 0 12px,
+      #2a2a2a 12px 24px
+    );
+}
+
+.greeting {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.5;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.greeting span {
+  display: block;
+}
+
+.subLabel {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+}
+
+.body {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  line-height: 1.9;
+  max-width: 540px;
+}
