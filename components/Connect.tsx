@@ -20,14 +20,14 @@ export default function Connect() {
         <div className={styles.right}>
           <div className={styles.social}>
             <a
-              href="https://www.linkedin.com/"
+              href="https://www.linkedin.com/in/sijia-shao-0a4154381/"
               target="_blank"
               rel="noopener noreferrer"
             >
               LinkedIn ↗
             </a>
             <a
-              href="https://github.com/"
+              href="https://github.com/FishShao"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -42,26 +42,6 @@ export default function Connect() {
             Seattle, WA, USA
           </div>
         </div>
-      </div>
-
-      <div className={styles.middleRow}>
-        <a href="/resume.pdf" target="_blank" rel="noopener">
-          [ Resume ]
-        </a>
-        <a
-          href="https://www.behance.net/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          [ Behance ]
-        </a>
-        <a
-          href="https://dribbble.com/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          [ Dribbble ]
-        </a>
       </div>
 
       <h2 className={styles.huge}>Sijia (Fish) Shao</h2>
